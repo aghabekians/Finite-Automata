@@ -1,4 +1,4 @@
-# Finite Automata — String Matching
+# Finite Automata - String Matching
 
 ## Overview
 
