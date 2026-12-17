@@ -21,11 +21,11 @@ M = (Q, Σ, δ, q₀, F)
 
 Where:
 
-- **Q** — finite set of states.
-- **Σ** — input alphabet.
-- **δ** — transition function.
-- **q₀** — initial state.
-- **F** — set of accepting states.
+- **Q** - finite set of states.
+- **Σ** - input alphabet.
+- **δ** - transition function.
+- **q₀** - initial state.
+- **F** - set of accepting states.
 
 For string matching, each state represents the length of
 the longest prefix of the pattern that matches a suffix
@@ -109,10 +109,10 @@ The pattern occurs at indices 0 and 2.
 
 Let:
 
-- **n** — length of the text.
-- **m** — length of the pattern.
-- **a** — size of the pattern alphabet.
-- **r** — number of matches.
+- **n** - length of the text.
+- **m** - length of the pattern.
+- **a** - size of the pattern alphabet.
+- **r** - number of matches.
 
 | Operation | Complexity |
 |---|---|
